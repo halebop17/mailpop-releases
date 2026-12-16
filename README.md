@@ -1,9 +1,3 @@
-# mailpop releases
+<p align="center"><img src="icon.png" width="128" alt="mailpop icon"></p>
 
-Signed and notarized builds of **mailpop**, the minimal, fast & native Mac email client.
-
-Download the latest DMG from [Releases](https://github.com/halebop17/mailpop-releases/releases/latest), open it and drag Mailpop to Applications.
-
-mailpop checks this page once a day and tells you when a new version is out (Settings → General).
-
-Needs a Mac with Apple silicon and macOS 15 or later.
+**mailpop** is the minimal, fast & native Mac email client. One list for all your accounts and the addresses you send from, Gmail-style conversations, labels and keyboard shortcuts, written in Swift for macOS with nothing else inside. Download the newest version from [Releases](https://github.com/halebop17/mailpop-releases/releases/latest).
