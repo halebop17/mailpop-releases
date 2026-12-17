@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+    <channel>
+        <title>mailpop</title>
+        <item>
+            <title>mailpop 1.2</title>
+            <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+            <sparkle:version>1</sparkle:version>
+            <sparkle:shortVersionString>1.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<p>Bug fixes</p>]]></description>
+            <enclosure url="https://github.com/halebop17/mailpop-releases/releases/download/v1.2/Mailpop-1.2.dmg" type="application/octet-stream" sparkle:edSignature="YBVp4MsywXLJRngRtqScrphMWA2fPhdm7f9JCLq7+emk+j7YuWm7HZIuVE9jl/j90JFTOoIblYhDKaK9oBCoBA==" length="12549807"/>
+        </item>
+    </channel>
+</rss>
