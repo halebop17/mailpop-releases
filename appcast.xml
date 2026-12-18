@@ -3,6 +3,15 @@
     <channel>
         <title>mailpop</title>
         <item>
+            <title>mailpop 1.3</title>
+            <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+            <sparkle:version>1.3</sparkle:version>
+            <sparkle:shortVersionString>1.3</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<p>Sender pictures</p><ul><li>A person&#x27;s photo from your Mac&#x27;s Contacts, or a company&#x27;s official mail logo, now shows in place of the initials. Google or iCloud contacts count too, once Contacts is on for that account in System Settings → Internet Accounts.</li><li>Settings → General → Sender pictures chooses where pictures show (the mail list, open emails, To and Cc) and where they come from (Contacts, company logos). The mail list starts without them.</li><li>Mail in Spam never shows a company logo, so a forged sender can&#x27;t borrow one.</li></ul><p>Also</p><ul><li>Unsubscribe is now a blue button beside the sender, easier to spot.</li><li>Initials are right for bare addresses (ds@… is now DS) and for names that start with an emoji, and every initials colour shows on the grey address chips.</li><li>Hovering the open conversation&#x27;s row in the list no longer lets the subject show through the action buttons.</li></ul>]]></description>
+            <enclosure url="https://github.com/halebop17/mailpop-releases/releases/download/v1.3/Mailpop-1.3.dmg" type="application/octet-stream" sparkle:edSignature="MFNcharskJrH1xeKM8+n1xjVs/45GMd+448X5+V2QCDICCeqkZSHE3xzL1lzl+MvcunaqAywYSejpiSM2OcrAg==" length="12585913"/>
+        </item>
+        <item>
             <title>mailpop 1.2</title>
             <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
             <sparkle:version>1</sparkle:version>
