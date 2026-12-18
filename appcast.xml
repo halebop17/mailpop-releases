@@ -3,6 +3,15 @@
     <channel>
         <title>mailpop</title>
         <item>
+            <title>mailpop 1.3.1</title>
+            <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+            <sparkle:version>1.3.1</sparkle:version>
+            <sparkle:shortVersionString>1.3.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<ul><li>Check for Updates opens the update window straight away, with the new version&#x27;s notes and Install Update.</li><li>In a conversation, folded messages show the sender&#x27;s picture at the same size as the open message.</li></ul>]]></description>
+            <enclosure url="https://github.com/halebop17/mailpop-releases/releases/download/v1.3.1/Mailpop-1.3.1.dmg" type="application/octet-stream" sparkle:edSignature="SOkfx3gpxeXmU47CfTENTniO57vs1z0J6M+DPZABcB5Th7Wg+FqiuZt5P0PAa7C4VaE5CxYirH7zMJyIq0XICA==" length="12585987"/>
+        </item>
+        <item>
             <title>mailpop 1.3</title>
             <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
             <sparkle:version>1.3</sparkle:version>
