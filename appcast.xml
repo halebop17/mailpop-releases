@@ -3,6 +3,15 @@
     <channel>
         <title>mailpop</title>
         <item>
+            <title>mailpop 1.4.1</title>
+            <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+            <sparkle:version>1.4.1</sparkle:version>
+            <sparkle:shortVersionString>1.4.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<ul><li>Improved: Star, Read and Unread change the moment you click or tap, also while an earlier change is still reaching the server.</li><li>Improved: A sent message shows in Sent within seconds.</li><li>Improved: When the connection drops partway through a change, MailPop tries once more by itself.</li><li>Fixed: Undo after Mark as Read marks only the messages that were unread again, not the whole conversation.</li></ul>]]></description>
+            <enclosure url="https://github.com/halebop17/mailpop-releases/releases/download/v1.4.1/Mailpop-1.4.1.dmg" type="application/octet-stream" sparkle:edSignature="uAClfVTguRddM5QuAZ22f58wc5nN67EZqiv0YCFm8h7dUmhvbZ48zRpgwVM9U5uhWXW6EICNBt7sN0/b+veeDQ==" length="17304656"/>
+        </item>
+        <item>
             <title>mailpop 1.4</title>
             <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
             <sparkle:version>1.4</sparkle:version>
