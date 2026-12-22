@@ -3,6 +3,15 @@
     <channel>
         <title>mailpop</title>
         <item>
+            <title>mailpop 1.4.2</title>
+            <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+            <sparkle:version>1.4.2</sparkle:version>
+            <sparkle:shortVersionString>1.4.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<ul><li>Fixed: Deleted mail no longer comes back for a moment, and stars no longer flicker off, when mail is being checked at the same time.</li><li>Fixed: Archived Gmail mail no longer disappears from All Mail, however old it is.</li><li>Fixed: Deleting Gmail mail puts each message in Trash once, and Undo puts it back in the Inbox, not All Mail.</li><li>Fixed: When a move only partly works (one account offline, or a folder refused), what moved stays moved, and Undo takes back exactly that.</li><li>Fixed: Archiving or moving a conversation leaves your own replies in Sent.</li><li>Fixed: A folder the server leaves out of its list once no longer loses its mail.</li><li>Fixed: Mail deleted in another app is no longer downloaded again at every check.</li><li>Fixed: After a server renumbers a folder, opening or moving an email can&#x27;t act on a different one.</li><li>Fixed: With several accounts, mail sent from an extra address is filed in Sent of the account that address belongs to.</li><li>Fixed: An account without a saved password says so, instead of seeming to save your changes.</li><li>Improved: Checking mail is quicker in big folders: only new mail is listed, with a full check every hour.</li><li>Improved: Downloading new mail ahead carries on when one account can&#x27;t connect.</li><li>Improved: The Inbox menu and the filter chip show email addresses instead of names.</li></ul>]]></description>
+            <enclosure url="https://github.com/halebop17/mailpop-releases/releases/download/v1.4.2/Mailpop-1.4.2.dmg" type="application/octet-stream" sparkle:edSignature="Bn5mOC1vraqtpe1bDHwmUQRASiXeVQRoi/TTjYS5TInlAswSdd3hguqD+fb0fxEX/yPVNS1d1NP/QzdxILXYCg==" length="17450562"/>
+        </item>
+        <item>
             <title>mailpop 1.4.1</title>
             <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
             <sparkle:version>1.4.1</sparkle:version>
